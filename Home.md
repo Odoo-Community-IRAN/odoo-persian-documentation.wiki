@@ -1,1 +1,3 @@
-Welcome to the odoo-persian-documentation wiki!
+Odoo Persian Documentation Guidelines
+
+* [Contributing](https://github.com/odoo/odoo/wiki/Contributing)
